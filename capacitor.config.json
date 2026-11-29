@@ -1,0 +1,9 @@
+{
+  "appId": "com.erenshop.app",
+  "appName": "Eren's Shop",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
