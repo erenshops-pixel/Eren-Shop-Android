@@ -1,0 +1,17 @@
+{
+  "name": "Eren's Shop",
+  "short_name": "Eren Shop",
+  "description": "Eren's Shop Official Android App",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090b18",
+  "theme_color": "#090b18",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
